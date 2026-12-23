@@ -1,0 +1,338 @@
+[
+  {
+    "message": {
+      "id": "m01",
+      "received": "2026-12-11T08:02:00+05:30",
+      "subject": "Where is my technician?",
+      "body": "My AC service was booked for today between 10 and 1. Nobody has called. Ticket SR-40112. Please tell me when he will come."
+    },
+    "ticket": "SR-40112",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40112 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hi, I’m sorry nobody has contacted you. For ticket SR-40112, the available record shows a service visit scheduled for 2026-12-11, 10:00-13:00. We can’t confirm from this record when the technician will arrive.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m02",
+      "received": "2026-12-11T08:15:00+05:30",
+      "subject": "Refund",
+      "body": "I returned the mixer grinder on 2 December, courier picked it up. Still no refund. Order KH-77821."
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Refund or cancellation requires a system action",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m03",
+      "received": "2026-12-11T08:31:00+05:30",
+      "subject": "washing machine leaking AGAIN",
+      "body": "This is the third visit. Third. The technician replaced the same pipe twice and it is leaking again. If this is not fixed this week I am going to the consumer forum. SR-39877. Call me on +91 90000 11223."
+    },
+    "ticket": "SR-39877",
+    "route": "Human review",
+    "priority": "Urgent",
+    "reason": "Conduct complaint or threatened escalation",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m04",
+      "received": "2026-12-11T08:47:00+05:30",
+      "subject": "technician kab aayega",
+      "body": "Bhaiya mera fridge repair ka ticket SR-40130 hai, technician kab aayega? Kal se wait kar rahe hain."
+    },
+    "ticket": "SR-40130",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40130 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "नमस्ते, इंतज़ार के लिए खेद है। आपके टिकट SR-40130 की उपलब्ध जानकारी के अनुसार अभी तकनीशियन नियुक्त नहीं हुआ है। कोई विज़िट समय सूचीबद्ध नहीं है। यह जानकारी पुरानी हो सकती है।",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m05",
+      "received": "2026-12-11T09:05:00+05:30",
+      "subject": "Status of my service request",
+      "body": "Hi, could you share the status of SR-40087? Thanks."
+    },
+    "ticket": "SR-40087",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40087 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hi, I’m sorry for the uncertainty. The available record for ticket SR-40087 shows a service visit scheduled for 2026-12-12, from 14:00-17:00. Thank you for your patience.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m06",
+      "received": "2026-12-11T09:20:00+05:30",
+      "subject": "Invoice 2291 – payment reminder",
+      "body": "Dear team, this is a reminder that invoice 2291 for compressor spares (Lot 14) is overdue by 21 days. Kindly arrange payment. Regards, Accounts, Sharma Cooling Components Pvt Ltd."
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Supplier payment request belongs with accounts",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m07",
+      "received": "2026-12-11T09:41:00+05:30",
+      "subject": "Re: Where is my technician?",
+      "body": "Following up on my earlier mail. Still nobody. SR-40112. It is 9:40 now."
+    },
+    "ticket": "SR-40112",
+    "route": "Human review",
+    "priority": "High",
+    "reason": "Repeat message on the same ticket; check the conversation",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m08",
+      "received": "2026-12-11T10:02:00+05:30",
+      "subject": "Warranty claim documents",
+      "body": "Attaching my Aadhaar for the warranty claim as your technician asked. Aadhaar no 4521 8890 1234. Ticket SR-40141. Invoice also attached."
+    },
+    "ticket": "SR-40141",
+    "route": "Human review",
+    "priority": "Urgent",
+    "reason": "Identity document or attachment needs secure handling",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m09",
+      "received": "2026-12-11T10:18:00+05:30",
+      "subject": "When will my service happen",
+      "body": "Ticket SR-40155. Please confirm the date."
+    },
+    "ticket": "SR-40155",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40155 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hi, I understand you’d like to confirm the service date. The available record for ticket SR-40155 shows a visit scheduled for 2026-12-15, 10:00-13:00.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m10",
+      "received": "2026-12-11T10:33:00+05:30",
+      "subject": "Status",
+      "body": "SR-40102 status please"
+    },
+    "ticket": "SR-40102",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40102 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hi, I’m sorry for the uncertainty. The available record for ticket SR-40102 shows it is waiting for a required part. No visit time is listed.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m11",
+      "received": "2026-12-11T10:59:00+05:30",
+      "subject": "Burning smell from the microwave",
+      "body": "The microwave started smelling of burning plastic while heating milk and the display went off. I have unplugged it. Is it safe to use? Do I need a technician? Model KMW-25, bought in October."
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Urgent",
+    "reason": "Possible appliance safety issue",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m12",
+      "received": "2026-12-11T11:14:00+05:30",
+      "subject": "Service request status",
+      "body": "Can you tell me when SR-40099 is scheduled? I need to take leave from work."
+    },
+    "ticket": "SR-40099",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40099 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hi, I understand you need to plan time off work. The available record for ticket SR-40099 lists a visit for 2026-12-12, 10:00-13:00.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m13",
+      "received": "2026-12-11T11:40:00+05:30",
+      "subject": "Cancel my service request",
+      "body": "Please cancel SR-40126, I got it fixed locally."
+    },
+    "ticket": "SR-40126",
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Refund or cancellation requires a system action",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m14",
+      "received": "2026-12-11T12:05:00+05:30",
+      "subject": "Status update needed",
+      "body": "SR-4011 status please, booked on Monday."
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Ticket reference is ambiguous or malformed",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m15",
+      "received": "2026-12-11T12:22:00+05:30",
+      "subject": "Re: Re: Where is my technician?",
+      "body": "Third mail. SR-40112. I took the day off for this. Very disappointed."
+    },
+    "ticket": "SR-40112",
+    "route": "Human review",
+    "priority": "High",
+    "reason": "Repeat message on the same ticket; check the conversation",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m16",
+      "received": "2026-12-11T12:48:00+05:30",
+      "subject": "Partnership",
+      "body": "Hi, we run an AI customer support platform used by 200+ brands. Would love 15 minutes to show you how we can cut your ticket volume by 60%."
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Low",
+    "reason": "Sales enquiry, not customer support",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m17",
+      "received": "2026-12-11T13:10:00+05:30",
+      "subject": "Technician visit",
+      "body": "My service SR-40144 - is it confirmed for tomorrow?"
+    },
+    "ticket": "SR-40144",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40144 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hello, I understand you’d like to confirm your visit. The available record for ticket SR-40144 lists a visit scheduled for 2026-12-12 from 14:00-17:00. We’re sorry we can’t confirm it from this record alone.",
+    "draft_source": "GPT (gpt-6-luna), wording edited"
+  },
+  {
+    "message": {
+      "id": "m18",
+      "received": "2026-12-11T13:36:00+05:30",
+      "subject": "Refund status KH-77960",
+      "body": "Returned the air fryer last week. When will I get my money back?"
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Refund or cancellation requires a system action",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m19",
+      "received": "2026-12-11T14:02:00+05:30",
+      "subject": "Status",
+      "body": "Hi, SR-40118, any update?"
+    },
+    "ticket": "SR-40118",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40118 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hello, our available record shows SR-40118 as scheduled for 2026-12-13 during 10:00-13:00.",
+    "draft_source": "Rule template (GPT draft failed fact check)"
+  },
+  {
+    "message": {
+      "id": "m20",
+      "received": "2026-12-11T14:25:00+05:30",
+      "subject": "Wrong technician behaviour",
+      "body": "The technician who came yesterday for SR-40093 was rude to my mother and asked for ₹500 extra in cash 'for parts'. Is this your policy?"
+    },
+    "ticket": "SR-40093",
+    "route": "Human review",
+    "priority": "Urgent",
+    "reason": "Conduct complaint or threatened escalation",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m21",
+      "received": "2026-12-11T15:01:00+05:30",
+      "subject": "Service date?",
+      "body": "Ticket SR-40160, when is the visit?"
+    },
+    "ticket": "SR-40160",
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "Ticket absent from the supplied export; verify in live system",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m22",
+      "received": "2026-12-11T15:30:00+05:30",
+      "subject": "Status please",
+      "body": "SR-40099 again. Is it tomorrow or not?"
+    },
+    "ticket": "SR-40099",
+    "route": "Human review",
+    "priority": "High",
+    "reason": "Repeat message on the same ticket; check the conversation",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m23",
+      "received": "2026-12-11T16:12:00+05:30",
+      "subject": "Geyser installation",
+      "body": "I want to book installation for a new geyser I bought from Amazon. How do I do that?"
+    },
+    "ticket": null,
+    "route": "Human review",
+    "priority": "Normal",
+    "reason": "New booking needs availability and policy check",
+    "draft": null,
+    "draft_source": null
+  },
+  {
+    "message": {
+      "id": "m24",
+      "received": "2026-12-11T16:40:00+05:30",
+      "subject": "service request",
+      "body": "sr 40133 kab hoga please batao"
+    },
+    "ticket": "SR-40133",
+    "route": "Draft for approval",
+    "priority": "Normal",
+    "reason": "Matched SR-40133 in the 2026-12-11T07:00:00+05:30 ticket export",
+    "draft": "Hello, our available record shows SR-40133 as scheduled for 2026-12-14 during 14:00-17:00.",
+    "draft_source": "Rule template (GPT draft failed fact check)"
+  }
+]

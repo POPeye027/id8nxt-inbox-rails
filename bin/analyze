@@ -1,0 +1,18 @@
+#!/usr/bin/env ruby
+require "json"
+require_relative "../app/services/inbox_triage"
+
+key_file = File.expand_path("../.env.local", __dir__)
+if ENV["OPENAI_API_KEY"].to_s.empty? && File.file?(key_file)
+  name, value = File.read(key_file).strip.split("=", 2)
+  ENV["OPENAI_API_KEY"] = value.strip if name == "OPENAI_API_KEY"
+end
+abort "Set OPENAI_API_KEY before running model analysis" if ENV["OPENAI_API_KEY"].to_s.empty?
+
+root = File.expand_path("..", __dir__)
+items = InboxTriage.new(File.join(root, "client-inbox.json"), drafter: OpenAiDraft.new).call
+target = File.join(root, "output.json")
+temp = "#{target}.tmp"
+File.write(temp, JSON.pretty_generate(items) + "\n")
+File.rename(temp, target)
+puts "Analyzed #{items.size} messages; generated #{items.count { |item| item[:draft_source]&.start_with?("GPT") }} GPT drafts"

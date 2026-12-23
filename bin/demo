@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+if command -v rbenv >/dev/null 2>&1; then
+  PATH="$(rbenv prefix 4.0.10)/bin:$PATH"
+  export PATH
+fi
+bundle install
+exec bundle exec rails server

@@ -1,0 +1,8 @@
+/config/master.key
+/config/credentials.yml.enc
+/log/*
+/tmp/*
+/.bundle/
+/.env.local
+/output.json.tmp
+/.github/

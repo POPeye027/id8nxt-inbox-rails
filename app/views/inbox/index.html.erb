@@ -1,0 +1,61 @@
+<main class="workspace">
+  <header class="masthead">
+    <div class="brand"><span class="brand-mark" aria-hidden="true">K</span><span>Kelvin <small>Customer operations</small></span></div>
+    <span class="environment">Inbox pilot <span aria-hidden="true">·</span> 11 Dec 2026</span>
+  </header>
+
+  <section class="overview" aria-labelledby="page-title">
+    <div>
+      <p class="eyebrow">SERVICE DESK / REVIEW QUEUE</p>
+      <h1 id="page-title">Make the next reply count.</h1>
+      <p class="intro">Every message has a route. Agents verify the ticket snapshot before any suggested reply goes out.</p>
+    </div>
+    <div class="metrics" aria-label="Queue summary">
+      <div class="metric"><strong><%= @items.size %></strong><span>Messages</span></div>
+      <div class="metric urgent-metric"><strong><%= @urgent_count %></strong><span>Urgent</span></div>
+      <div class="metric"><strong><%= @counts.fetch("Draft for approval", 0) %></strong><span>Drafts</span></div>
+    </div>
+  </section>
+
+  <div class="notice" role="note"><strong>Snapshot only.</strong> Ticket data was exported at 07:00. No email is sent from this screen.</div>
+
+  <div class="content-grid">
+    <section class="inbox" aria-labelledby="inbox-title">
+      <div class="section-heading"><div><p class="eyebrow">WORKLIST</p><h2 id="inbox-title">Inbox</h2></div><span class="queue-total"><%= @visible_items.size %> shown</span></div>
+      <nav class="filters" aria-label="Filter messages">
+        <% { "all" => "All", "urgent" => "Urgent", "human" => "Human review", "drafts" => "Drafts" }.each do |key, label| %>
+          <%= link_to label, root_path(filter: key), class: "filter #{'active' if @filter == key}", "aria-current": (@filter == key ? "page" : nil) %>
+        <% end %>
+      </nav>
+      <div class="queue-list">
+        <% @visible_items.each do |item| %>
+          <% message = item.fetch(:message) %>
+          <%= link_to root_path(filter: @filter, id: message.fetch("id"), anchor: "detail"), class: "queue-item #{'selected' if @selected == item}", "aria-current": (@selected == item ? "true" : nil) do %>
+            <span class="queue-item-top"><span class="message-id"><%= message.fetch("id").upcase %></span><span><%= message.fetch("received")[11, 5] %></span></span>
+            <span class="queue-subject"><%= message.fetch("subject") %></span>
+            <span class="queue-preview"><%= truncate(message.fetch("body"), length: 92) %></span>
+            <span class="queue-item-bottom"><span class="status-dot <%= item[:priority].downcase %>" aria-hidden="true"></span><span><%= item.fetch(:priority) %> · <%= item.fetch(:route) %></span></span>
+          <% end %>
+        <% end %>
+      </div>
+    </section>
+
+    <% if @selected %>
+      <% message = @selected.fetch(:message) %>
+      <section class="detail" id="detail" aria-labelledby="detail-title">
+        <div class="detail-heading"><div><p class="eyebrow">MESSAGE <%= message.fetch("id").upcase %></p><h2 id="detail-title"><%= message.fetch("subject") %></h2></div><span class="priority-label <%= @selected[:priority].downcase %>"><%= @selected.fetch(:priority) %></span></div>
+        <div class="meta-row"><span>Received <%= message.fetch("received")[0, 16].tr("T", " ") %></span><span><%= @selected[:ticket] || "No matched ticket" %></span></div>
+
+        <div class="panel-block"><h3>Customer message</h3><p class="customer-body"><%= message.fetch("body") %></p></div>
+
+        <div class="decision"><p class="eyebrow">RECOMMENDED ROUTE</p><div class="decision-row"><strong><%= @selected.fetch(:route) %></strong><span><%= @selected.fetch(:reason) %></span></div></div>
+
+        <% if @selected[:draft] %>
+          <div class="panel-block draft-block"><div class="draft-heading"><h3>Suggested reply</h3><span><%= @selected[:draft_source] %></span></div><p class="draft-body"><%= @selected.fetch(:draft) %></p><p class="review-reminder">Verify the live ticket status and edit this draft before sending.</p></div>
+        <% else %>
+          <div class="panel-block human-block"><h3>Agent action</h3><p>Review this message and its full conversation. No reply was drafted for this case.</p></div>
+        <% end %>
+      </section>
+    <% end %>
+  </div>
+</main>
